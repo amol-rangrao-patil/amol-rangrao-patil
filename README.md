@@ -1,6 +1,20 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/assets/animated-grid-banner.svg" width="100%" alt="Amol Patil animated transparent gradient grid banner" />
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/assets/animated-grid-banner.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/assets/animated-grid-banner-light.svg"
+  />
+  <img
+    src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/assets/animated-grid-banner.svg"
+    width="100%"
+    alt="Amol Patil — animated transparent gradient grid banner"
+  />
+</picture>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=amol-rangrao-patil&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/amol-rangrao-patil?label=FOLLOWERS&style=for-the-badge&color=06B6D4)
