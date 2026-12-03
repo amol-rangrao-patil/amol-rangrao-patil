@@ -1,10 +1,10 @@
-# 👋 Hi, I'm Amol Patil
-
-### 📊 Data Analyst · Data Science Student · Python Developer · AI Enthusiast
-
 <div align="center">
 
-**Turning Data Into Meaningful Insights | Building Useful Technology**
+# ✦ AMOL PATIL
+
+### DATA ANALYST&nbsp; | &nbsp;DATA SCIENCE STUDENT&nbsp; | &nbsp;TECHNOLOGY BUILDER
+
+**Turning Data Into Insights · Transforming Ideas Into Innovation**
 
 ![Profile Views](https://komarev.com/ghpvc/?username=amol-rangrao-patil&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/amol-rangrao-patil?label=FOLLOWERS&style=for-the-badge&color=0891B2)
@@ -89,11 +89,24 @@ A selection of repositories from my GitHub:
 
 <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="GitHub profile contribution summary" />
 
-<img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub statistics" />
-<img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repositories by programming language" />
-
-<img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most used commit languages" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amol-rangrao-patil&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" width="49%" alt="Top programming languages" />
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/3-stats.svg" width="100%" alt="GitHub statistics" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="100%" alt="Repositories by programming language" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="100%" alt="Most used commit languages" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/4-productive-time.svg" width="100%" alt="Most productive coding time" />
+    </td>
+  </tr>
+</table>
 
 </div>
 
