@@ -12,7 +12,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=amol-rangrao-patil&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/amol-rangrao-patil?label=FOLLOWERS&style=for-the-badge&color=0891B2" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/amol-rangrao-patil?style=for-the-badge&color=7C3AED&label=REPOSITORY%20STARS" alt="Repository stars" />
+
 
 </div>
 
