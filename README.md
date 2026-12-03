@@ -104,11 +104,11 @@ Hi! I'm **Amol Patil**, a Data Science student and aspiring **Data Analyst** fro
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=amol-rangrao-patil&show_icons=true&rank_icon=github&include_all_commits=true&theme=tokyonight&hide_border=true&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub overview and statistics" />
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amol-rangrao-patil&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amol-rangrao-patil&theme=tokyonight" width="98%" alt="GitHub contribution profile summary" />
+<img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="98%" alt="GitHub contribution profile summary" />
 
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amol-rangrao-patil&theme=tokyonight" alt="Repositories by language" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amol-rangrao-patil&theme=tokyonight" alt="Most committed languages" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amol-rangrao-patil&theme=tokyonight" alt="GitHub summary statistics" />
+<img height="165" src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories by language" />
+<img height="165" src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most committed languages" />
+<img height="165" src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub summary statistics" />
 
 </div>
 
