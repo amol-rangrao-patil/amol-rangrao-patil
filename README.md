@@ -1,14 +1,10 @@
 <div align="center">
 
-# ✦ AMOL PATIL
+<img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/assets/animated-grid-banner.svg" width="100%" alt="Amol Patil animated transparent gradient grid banner" />
 
-### DATA ANALYST&nbsp; | &nbsp;DATA SCIENCE STUDENT&nbsp; | &nbsp;TECHNOLOGY BUILDER
-
-**Turning Data Into Insights · Transforming Ideas Into Innovation**
-
-![Profile Views](https://komarev.com/ghpvc/?username=amol-rangrao-patil&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/amol-rangrao-patil?label=FOLLOWERS&style=for-the-badge&color=0891B2)
-![Public Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/amol-rangrao-patil&query=$.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&color=7C3AED)
+![Profile Views](https://komarev.com/ghpvc/?username=amol-rangrao-patil&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/amol-rangrao-patil?label=FOLLOWERS&style=for-the-badge&color=06B6D4)
+![Public Repositories](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/amol-rangrao-patil&query=$.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&color=10B981)
 
 </div>
 
