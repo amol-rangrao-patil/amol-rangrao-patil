@@ -77,24 +77,18 @@ I enjoy working with data, discovering patterns, building useful projects and sh
 
 A few repositories from my GitHub. Explore them to see what I'm learning and building.
 
-<div align="center">
+| Project | Area | Explore |
+|---|---|---|
+| **Zomato Data Analysis** | Data analytics and exploration | [View repository →](https://github.com/amol-rangrao-patil/zomato-data-analysis) |
+| **Jarvis AI** | AI and Python development | [View repository →](https://github.com/amol-rangrao-patil/jarvis-AI) |
+| **Orion Platforms** | Software services and technology | [View repository →](https://github.com/amol-rangrao-patil/orion-platforms) |
+| **Portfolio** | Personal work and projects | [View repository →](https://github.com/amol-rangrao-patil/portfolio) |
+| **Python Weather App** | Python application | [View repository →](https://github.com/amol-rangrao-patil/python-weather-app) |
+| **Auracert Certificate Generator** | Certificate generation project | [View repository →](https://github.com/amol-rangrao-patil/Auracert-Certificate-Generator) |
+| **The SoulSoil Sync** | Community project | [View repository →](https://github.com/amol-rangrao-patil/The-SoulSoil-Sync) |
+| **Battle of Bands** | Event / creative project | [View repository →](https://github.com/amol-rangrao-patil/Battle-of-Bands) |
 
-<a href="https://github.com/amol-rangrao-patil/zomato-data-analysis">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=amol-rangrao-patil&repo=zomato-data-analysis&theme=tokyonight&hide_border=true" width="49%" alt="Zomato Data Analysis project" />
-</a>
-<a href="https://github.com/amol-rangrao-patil/jarvis-AI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=amol-rangrao-patil&repo=jarvis-AI&theme=tokyonight&hide_border=true" width="49%" alt="Jarvis AI project" />
-</a>
-<a href="https://github.com/amol-rangrao-patil/orion-platforms">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=amol-rangrao-patil&repo=orion-platforms&theme=tokyonight&hide_border=true" width="49%" alt="Orion Platforms project" />
-</a>
-<a href="https://github.com/amol-rangrao-patil/portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=amol-rangrao-patil&repo=portfolio&theme=tokyonight&hide_border=true" width="49%" alt="Portfolio project" />
-</a>
-
-</div>
-
-**More repositories:** [Python Weather App](https://github.com/amol-rangrao-patil/python-weather-app) · [Auracert Certificate Generator](https://github.com/amol-rangrao-patil/Auracert-Certificate-Generator) · [The SoulSoil Sync](https://github.com/amol-rangrao-patil/The-SoulSoil-Sync) · [Battle of Bands](https://github.com/amol-rangrao-patil/Battle-of-Bands)
+[Browse all repositories →](https://github.com/amol-rangrao-patil?tab=repositories)
 
 ---
 
