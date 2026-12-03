@@ -116,26 +116,37 @@ I enjoy working with data, discovering meaningful patterns, building intelligent
 
 ## 🚀 Featured Projects
 
-### 💼 Orion Platforms
+<p align="center">
+  <a href="https://github.com/amol-rangrao-patil/orion-platforms">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=amol-rangrao-patil&repo=orion-platforms&theme=tokyonight&hide_border=true" alt="Orion Platforms" />
+  </a>
+  <a href="https://github.com/amol-rangrao-patil/zomato-data-analysis">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=amol-rangrao-patil&repo=zomato-data-analysis&theme=tokyonight&hide_border=true" alt="Zomato Data Analysis" />
+  </a>
+  <a href="https://github.com/amol-rangrao-patil/jarvis-AI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=amol-rangrao-patil&repo=jarvis-AI&theme=tokyonight&hide_border=true" alt="Jarvis AI" />
+  </a>
+  <a href="https://github.com/amol-rangrao-patil/portfolio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=amol-rangrao-patil&repo=portfolio&theme=tokyonight&hide_border=true" alt="Portfolio" />
+  </a>
+</p>
 
-**Founder & CEO | Software Development Company**
+- 💼 [Orion Platforms – Official Website](https://orion-platforms.vercel.app/)
+- 📊 [Zomato Data Analysis – Repository](https://github.com/amol-rangrao-patil/zomato-data-analysis)
+- 🤖 [Jarvis AI – Repository](https://github.com/amol-rangrao-patil/jarvis-AI)
+- 🌐 [Portfolio – Repository](https://github.com/amol-rangrao-patil/portfolio)
 
-Building software solutions, exploring innovative technologies and turning ideas into practical digital products.
+---
 
-- 🌐 [Official Website](https://orion-platforms.vercel.app/)
-- 💻 [GitHub Repository](https://github.com/amol-rangrao-patil/orion-platforms)
+## 🐍 Contribution Snake
 
-### 📊 Data Analytics Projects
-
-Exploring data analysis, data cleaning, visualization, statistical analysis and machine learning through practical projects.
-
-- 📂 [Explore My Repositories](https://github.com/amol-rangrao-patil?tab=repositories)
-
-### 🤖 AI & Technology Projects
-
-Experimenting with AI-powered applications, Gemini integrations, automation and developer tools.
-
-- 📂 [Explore My Projects](https://github.com/amol-rangrao-patil?tab=repositories)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
 ---
 
