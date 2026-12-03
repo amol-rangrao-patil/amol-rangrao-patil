@@ -5,7 +5,6 @@
 \<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Turning+Raw+Data+Into+Meaningful+Insights;Exploring+Data+Analytics+%26+Visualization;Building+AI-Powered+Solutions;Learning+%2C+Building+%26+Innovating](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=800\&lines=Turning+Raw+Data+Into+Meaningful+Insights;Exploring+Data+Analytics+%26+Visualization;Building+AI-Powered+Solutions;Learning+%2C+Building+%26+Innovating)" alt="Typing SVG" />
 \</p>
-
 \<p align="center">
 &#x20; \<img src="[https://komarev.com/ghpvc/?username=amol-rangrao-patil&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=amol-rangrao-patil\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" />
 &#x20; \<img src="[https://img.shields.io/github/followers/amol-rangrao-patil?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/amol-rangrao-patil?label=Followers\&style=for-the-badge\&color=blue)" alt="Followers" />
