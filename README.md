@@ -6,6 +6,18 @@
   <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/assets/animated-grid-banner.svg" width="100%" alt="Amol Patil — animated gradient grid banner" />
 </picture>
 
+<div align="center">
+
+### ✨ My Personal App Splash Screen
+
+<a href="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/assets/amol-patil-glass-splash.svg">
+  <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/assets/amol-patil-glass-splash.svg" width="58%" alt="Amol Patil — white glassmorphism technology splash screen" />
+</a>
+
+*White glass • AP identity • AI network • Data & technology*
+
+</div>
+
 <p>
   <a href="https://komarev.com/ghpvc/?username=amol-rangrao-patil"><img src="https://komarev.com/ghpvc/?username=amol-rangrao-patil&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views" /></a>
   <a href="https://github.com/amol-rangrao-patil?tab=followers"><img src="https://img.shields.io/github/followers/amol-rangrao-patil?label=FOLLOWERS&style=for-the-badge&color=0891B2" alt="GitHub followers" /></a>
