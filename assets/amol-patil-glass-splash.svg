@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1400" viewBox="0 0 1000 1400" role="img" aria-labelledby="title desc">
+<title id="title">Amol Patil — Glassmorphism Tech Splash Screen</title>
+<desc id="desc">A white glassmorphism splash screen with an AP gradient mark, analytics bars, connected AI profile, cloud, database and globe.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eaf5ff"/><stop offset=".48" stop-color="#fff"/><stop offset="1" stop-color="#e9f7ff"/></linearGradient>
+ <linearGradient id="ap" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#087bff"/><stop offset=".48" stop-color="#00c7b7"/><stop offset="1" stop-color="#ff4a36"/></linearGradient>
+ <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#087bff"/><stop offset=".5" stop-color="#30d7d4"/><stop offset="1" stop-color="#ffb21a"/></linearGradient>
+ <radialGradient id="glass"><stop stop-color="#fff" stop-opacity=".96"/><stop offset="1" stop-color="#dff3ff" stop-opacity=".72"/></radialGradient>
+ <linearGradient id="head" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061d55"/><stop offset=".55" stop-color="#087bdb"/><stop offset="1" stop-color="#5be5ee"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="24"/></filter>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.4" fill="#72a9db" opacity=".32"/></pattern>
+</defs>
+<rect width="1000" height="1400" fill="url(#bg)"/>
+<path d="M0 240 240 0h110L0 350M1000 1080 680 1400h-100l420-430" fill="none" stroke="#b7d9f6" stroke-width="5" opacity=".55"/>
+<path d="M0 285h125l100-100h95M1000 1115H870l-100 100h-95" fill="none" stroke="#8ec6f1" stroke-width="4" opacity=".55"/>
+<rect x="90" y="105" width="170" height="170" fill="url(#dots)"/><rect x="735" y="1120" width="170" height="170" fill="url(#dots)"/>
+<ellipse cx="500" cy="720" rx="360" ry="360" fill="#8bbce7" opacity=".25" filter="url(#shadow)"/>
+<circle cx="500" cy="690" r="345" fill="url(#glass)" stroke="#c5e6fb" stroke-width="8"/>
+<circle cx="500" cy="690" r="330" fill="none" stroke="url(#ring)" stroke-width="12" stroke-dasharray="650 95 450 90 250 80" stroke-linecap="round"/>
+<circle cx="500" cy="690" r="315" fill="none" stroke="#fff" stroke-width="5" opacity=".9"/>
+<!-- analytics -->
+<g transform="translate(190 565)"><path d="M0 150h150" stroke="#173d70" stroke-width="8" stroke-linecap="round"/><rect x="15" y="95" width="22" height="55" rx="5" fill="#00b98f"/><rect x="48" y="65" width="22" height="85" rx="5" fill="#08a9ed"/><rect x="81" y="35" width="22" height="115" rx="5" fill="#ffbd21"/><rect x="114" y="82" width="22" height="68" rx="5" fill="#ff5a3d"/></g>
+<!-- AP monogram -->
+<g transform="translate(320 420)">
+ <path d="M0 210 105 0h65l118 210h-78l-73-139-69 139z" fill="url(#ap)"/>
+ <path d="M220 0h125c72 0 111 37 111 94s-39 94-111 94h-65v22h-60V0zm60 54v80h61c34 0 53-13 53-40s-19-40-53-40z" fill="url(#ap)"/>
+</g>
+<!-- AI profile silhouette -->
+<path d="M705 420c-68-8-116 39-126 103-5 34 4 60-18 91-14 19-29 34-27 49 2 11 20 18 38 20-12 20-9 37 9 47 4 34 24 51 55 48l31-4 34 74 105-37-29-98c-5-18 1-42 13-61 22-36 33-83 22-133-12-56-49-91-107-99z" fill="url(#head)" stroke="#a8dfff" stroke-width="7"/>
+<g fill="none" stroke="#7eeeff" stroke-width="3" opacity=".9">
+ <path d="m620 490 53-25 47 30 42-22 39 39-22 48-49 8-42 48-55-12-39-46z"/>
+ <path d="m673 465 2 62 47 30-7 58m47-110-40 52 49 43m-111-15-15 59 58 29 57-23"/>
+</g>
+<g fill="#ffe36b"><circle cx="673" cy="465" r="7"/><circle cx="720" cy="495" r="7"/><circle cx="762" cy="473" r="7"/><circle cx="801" cy="512" r="7"/><circle cx="751" cy="557" r="7"/><circle cx="673" cy="527" r="7"/><circle cx="715" cy="615" r="7"/></g>
+<!-- cloud and database -->
+<g transform="translate(190 790)" fill="none" stroke="#1478c9" stroke-width="9"><path d="M18 58c-25 0-36-18-30-38 6-18 23-25 41-19 12-34 65-36 78 0 28-2 42 17 38 37-4 16-18 20-34 20H18z"/><path d="M36 65v55m44-55v55" stroke-width="5"/></g>
+<g transform="translate(290 900)"><ellipse cx="40" cy="12" rx="35" ry="13" fill="#34a9ed"/><path d="M5 12v75c0 17 70 17 70 0V12" fill="#087fce"/><ellipse cx="40" cy="87" rx="35" ry="13" fill="#0759a7"/><path d="M5 38c0 17 70 17 70 0M5 62c0 17 70 17 70 0" fill="none" stroke="#b9edff" stroke-width="4"/></g>
+<!-- connected globe -->
+<circle cx="600" cy="1010" r="110" fill="#0b3f85" stroke="#5bd9ef" stroke-width="6"/>
+<path d="M500 1010h200M600 900c-55 55-55 165 0 220m0-220c55 55 55 165 0 220M520 955c52 30 108 30 160 0m-160 110c52-30 108-30 160 0" fill="none" stroke="#8eeeff" stroke-width="4"/>
+<path d="m510 975 55-35 48 28 52-18 30 60-45 45-55-12-48 32-35-40z" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/>
+<!-- name -->
+<text x="500" y="850" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="800" letter-spacing="12" fill="#102e62">AMOL</text>
+<text x="500" y="910" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="600" letter-spacing="18" fill="#173e78">PATIL</text>
+<path d="M330 935h340" stroke="url(#ring)" stroke-width="7" stroke-linecap="round"/>
+<text x="500" y="1190" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" letter-spacing="5" fill="#245184">DATA • AI • TECHNOLOGY</text>
+<text x="500" y="1235" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="3" fill="#6284a8">TURNING IDEAS INTO INNOVATION</text>
+</svg>
