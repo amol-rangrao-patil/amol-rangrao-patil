@@ -73,7 +73,7 @@ I'm passionate about exploring data, discovering meaningful patterns and buildin
 **Programming & Web**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,mysql,html,css,react&perline=8" alt="Programming and web technologies">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,mysql,html,css&perline=8" alt="Programming and web technologies">
 </p>
 
 **Data Science & Analytics**
