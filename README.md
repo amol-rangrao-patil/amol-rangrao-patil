@@ -33,27 +33,27 @@ Hello! I'm **Amol Patil**, a **B.Tech Data Science student at D. Y. Patil Colleg
 
 I'm passionate about exploring data, discovering meaningful patterns and building technology that solves real-world problems. I enjoy learning through hands-on projects, experimenting with tools and continuously improving my skills.
 
-<table width="100%" align="center" cellpadding="18" cellspacing="0">
+<table width="100%" align="center" cellpadding="14" cellspacing="0">
   <tr>
     <td align="center" valign="middle" width="25%">
-      <h2>📊</h2>
-      <b>Data Analytics</b><br><br>
-      <sub>Insights · Visualization</sub>
+      <h3>📊</h3>
+      <strong>Data Analytics</strong>
+      <br><sub>Insights &amp; Visualization</sub>
     </td>
     <td align="center" valign="middle" width="25%">
-      <h2>🐍</h2>
-      <b>Programming</b><br><br>
-      <sub>Python · SQL</sub>
+      <h3>🐍</h3>
+      <strong>Programming</strong>
+      <br><sub>Python &amp; SQL</sub>
     </td>
     <td align="center" valign="middle" width="25%">
-      <h2>🤖</h2>
-      <b>AI & Automation</b><br><br>
-      <sub>Exploration · Building</sub>
+      <h3>🤖</h3>
+      <strong>AI &amp; Automation</strong>
+      <br><sub>Intelligent Solutions</sub>
     </td>
     <td align="center" valign="middle" width="25%">
-      <h2>💡</h2>
-      <b>Problem Solving</b><br><br>
-      <sub>Ideas · Projects</sub>
+      <h3>💡</h3>
+      <strong>Problem Solving</strong>
+      <br><sub>Ideas into Projects</sub>
     </td>
   </tr>
 </table>
