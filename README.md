@@ -3,76 +3,80 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/assets/animated-grid-banner.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/assets/animated-grid-banner-light.svg">
-  <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/assets/animated-grid-banner.svg" width="100%" alt="Amol Patil — animated technology and data grid banner">
+  <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/assets/animated-grid-banner.svg" width="100%" alt="Animated technology grid banner">
 </picture>
 
-# Hi, I'm Amol Patil 👋
+<br>
 
-### Data Science Student · Aspiring Data Analyst · Technology Builder
+# AMOL PATIL
 
-**I turn data into insights and ideas into useful solutions.**
+### Data Science Student | Aspiring Data Analyst | Developer
+
+**Turning data into insights. Turning ideas into solutions.**
 
 <p>
-  <a href="https://github.com/amol-rangrao-patil"><img src="https://img.shields.io/badge/GitHub-amol--rangrao--patil-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
+  <a href="https://github.com/amol-rangrao-patil"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/amol-rangrao-patil/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:tech.amolpatil@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:tech.amolpatil@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=amol-rangrao-patil&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" alt="Profile views">
-  <img src="https://img.shields.io/github/followers/amol-rangrao-patil?label=Followers&style=flat-square&color=0891B2" alt="GitHub followers">
-</p>
+<img src="https://komarev.com/ghpvc/?username=amol-rangrao-patil&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" alt="Profile views">
+<img src="https://img.shields.io/github/followers/amol-rangrao-patil?label=GitHub%20Followers&style=flat-square&color=0891B2" alt="GitHub followers">
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ✦ About Me
 
-I'm **Amol Patil**, a **B.Tech Data Science student at D. Y. Patil College of Engineering & Technology, Kolhapur**. I'm interested in understanding data, finding meaningful patterns and using technology to solve practical problems.
+Hello! I'm **Amol Patil**, a **B.Tech Data Science student at D. Y. Patil College of Engineering & Technology, Kolhapur**.
 
-I enjoy learning by building projects, exploring new tools and collaborating with developer communities.
-
-- 🎓 **Education:** B.Tech Data Science — D. Y. Patil College of Engineering & Technology, Kolhapur.
-- 📊 **Primary interest:** Data Analytics, data visualization and insight generation.
-- 🐍 **Programming:** Python, SQL and problem-solving.
-- 🤖 **Exploring:** AI applications, automation and cloud technologies.
-- 🤝 **Open to:** Collaborations, learning opportunities and meaningful projects.
-
-## 🎯 What I'm Working Towards
+I'm passionate about exploring data, discovering meaningful patterns and building technology that solves real-world problems. I enjoy learning through hands-on projects, experimenting with tools and continuously improving my skills.
 
 <table>
   <tr>
-    <td width="50%">
-      <h3>📊 Data Analytics</h3>
-      Exploring datasets, cleaning data, finding patterns and communicating insights through visualizations.
+    <td align="center" width="25%">
+      <h2>📊</h2>
+      <b>Data Analytics</b><br>
+      <sub>Insights · Visualization</sub>
     </td>
-    <td width="50%">
-      <h3>🤖 AI & Technology</h3>
-      Learning how AI tools and automation can support useful, real-world applications.
+    <td align="center" width="25%">
+      <h2>🐍</h2>
+      <b>Programming</b><br>
+      <sub>Python · SQL</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>💻 Development</h3>
-      Strengthening programming fundamentals and building practical software projects.
+    <td align="center" width="25%">
+      <h2>🤖</h2>
+      <b>AI & Automation</b><br>
+      <sub>Exploration · Building</sub>
     </td>
-    <td width="50%">
-      <h3>🌱 Community</h3>
-      Sharing knowledge, collaborating with peers and participating in developer initiatives.
+    <td align="center" width="25%">
+      <h2>💡</h2>
+      <b>Problem Solving</b><br>
+      <sub>Ideas · Projects</sub>
     </td>
   </tr>
 </table>
 
-## 🧰 Tech Stack
+## ✦ Current Focus
 
-### Languages & Development
+- **Data Analytics** — exploring, cleaning and interpreting datasets to find useful insights.
+- **Data Visualization** — presenting information through clear and meaningful visuals.
+- **AI & Machine Learning** — learning practical applications of intelligent systems.
+- **Software Development** — strengthening programming fundamentals through projects.
+- **Continuous Learning** — collaborating, experimenting and improving every day.
+
+## ✦ Technology Stack
+
+<div align="center">
+
+**Programming & Web**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,c,cpp,java,html,css,react&perline=8" alt="Python, MySQL, C, C++, Java, HTML, CSS and React">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,mysql,html,css,react&perline=8" alt="Programming and web technologies">
 </p>
 
-### Data & Machine Learning
+**Data Science & Analytics**
 
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
@@ -82,68 +86,80 @@ I enjoy learning by building projects, exploring new tools and collaborating wit
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
 </p>
 
-### Tools & Platforms
+**Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,linux,firebase,gcp&perline=8" alt="Git, GitHub, VS Code, Figma, Postman, Linux, Firebase and Google Cloud">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,linux,firebase,gcp&perline=8" alt="Developer tools and platforms">
 </p>
 
-## 🚀 Featured Projects
+</div>
 
-A selection of projects and experiments from my development journey.
+## ✦ Featured Projects
+
+A few things I've explored, designed and built.
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>📊 <a href="https://github.com/amol-rangrao-patil/zomato-data-analysis">Zomato Data Analysis</a></h3>
-      Data exploration and analytics project focused on discovering patterns in restaurant data.
+      <sub>DATA ANALYTICS</sub>
+      <p>Exploring restaurant data to uncover patterns, trends and useful insights.</p>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/amol-rangrao-patil/jarvis-AI">Jarvis AI</a></h3>
-      Python-based AI assistant project exploring voice interaction and automation.
+      <sub>PYTHON · AI</sub>
+      <p>A Python assistant project exploring voice interaction and automation.</p>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3>🚀 <a href="https://github.com/amol-rangrao-patil/orion-platforms">Orion Platforms</a></h3>
-      Software services and technology initiative focused on building practical digital solutions.
-    </td>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/amol-rangrao-patil/portfolio">Personal Portfolio</a></h3>
-      My portfolio project for presenting skills, work and development progress.
+      <sub>WEB DEVELOPMENT</sub>
+      <p>A personal space to showcase my skills, projects and learning journey.</p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <h3>🌦️ <a href="https://github.com/amol-rangrao-patil/python-weather-app">Python Weather App</a></h3>
-      A Python application built around weather information.
-    </td>
-    <td width="50%">
-      <h3>📜 <a href="https://github.com/amol-rangrao-patil/Auracert-Certificate-Generator">Auracert Certificate Generator</a></h3>
-      A project for generating certificates.
+      <sub>PYTHON · API</sub>
+      <p>A simple application built to work with weather information.</p>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3>🌱 <a href="https://github.com/amol-rangrao-patil/The-SoulSoil-Sync">The SoulSoil Sync</a></h3>
-      A community-focused project connecting technology and collaboration.
+    <td width="50%" valign="top">
+      <h3>📜 <a href="https://github.com/amol-rangrao-patil/Auracert-Certificate-Generator">Auracert Certificate Generator</a></h3>
+      <sub>APPLICATION DEVELOPMENT</sub>
+      <p>A tool designed to simplify certificate generation.</p>
     </td>
-    <td width="50%">
+    <td width="50%" valign="top">
+      <h3>🌱 <a href="https://github.com/amol-rangrao-patil/The-SoulSoil-Sync">The SoulSoil Sync</a></h3>
+      <sub>COMMUNITY · TECHNOLOGY</sub>
+      <p>A collaborative initiative connecting people, ideas and technology.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 <a href="https://github.com/amol-rangrao-patil/orion-platforms">Orion Platforms</a></h3>
+      <sub>SOFTWARE · WEB</sub>
+      <p>A technology project focused on practical digital solutions.</p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🎸 <a href="https://github.com/amol-rangrao-patil/Battle-of-Bands">Battle of Bands</a></h3>
-      An event and creative project.
+      <sub>EVENT · CREATIVE PROJECT</sub>
+      <p>A creative event-focused project from my development journey.</p>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/amol-rangrao-patil?tab=repositories"><img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"></a>
-</p>
+<div align="center">
+  <a href="https://github.com/amol-rangrao-patil?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all projects">
+  </a>
+</div>
 
-## 📈 GitHub Analytics
+## ✦ GitHub Overview
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="GitHub contribution summary">
+<img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="GitHub contribution overview">
 
 <table>
   <tr>
@@ -151,7 +167,7 @@ A selection of projects and experiments from my development journey.
       <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/3-stats.svg" width="100%" alt="GitHub statistics">
     </td>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="100%" alt="Repository language breakdown">
+      <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="100%" alt="Languages across repositories">
     </td>
   </tr>
   <tr>
@@ -166,34 +182,31 @@ A selection of projects and experiments from my development journey.
 
 </div>
 
-## 🐍 Contribution Graph
+## ✦ Contribution Activity
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution graph">
+    <img src="https://raw.githubusercontent.com/amol-rangrao-patil/amol-rangrao-patil/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution graph">
   </picture>
 </div>
 
-## 🏅 Community & Milestones
+---
 
-- Active in student technology and developer community initiatives.
-- Interested in data, AI, software development and responsible innovation.
-
-## 🤝 Let's Connect
+## ✦ Let's Connect
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/amol-rangrao-patil/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://instagram.com/amol_insta_now"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="mailto:tech.amolpatil@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://orion-platforms.vercel.app/"><img src="https://img.shields.io/badge/Orion%20Platforms-Visit-3984D6?style=for-the-badge&logo=vercel&logoColor=white" alt="Orion Platforms"></a>
+<a href="mailto:tech.amolpatil@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://orion-platforms.vercel.app/"><img src="https://img.shields.io/badge/Website-Visit-3984D6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 
 <br><br>
 
-**Thanks for visiting my profile!**
+### Thanks for stopping by! 👋
 
-*Keep learning. Keep building. Keep creating impact.*
+**Keep learning · Keep building · Keep growing**
 
 </div>
