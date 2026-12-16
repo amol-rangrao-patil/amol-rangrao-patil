@@ -103,15 +103,12 @@ I'm passionate about exploring data, discovering meaningful patterns and buildin
 <p>
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras">
-  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge&logo=python&logoColor=white" alt="XGBoost">
 </p>
 
 **Databases & Data Engineering**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&perline=8" alt="MySQL, PostgreSQL, MongoDB, and SQLite">
+  <img src="https://skillicons.dev/icons?i=mysql&perline=8" alt="MySQL">
   <img src="https://img.shields.io/badge/ETL_Data_Pipelines-2563EB?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="ETL and data pipelines">
   <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark">
 </p>
