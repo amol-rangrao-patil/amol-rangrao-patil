@@ -21,7 +21,6 @@
 <p>
   <img src="https://komarev.com/ghpvc/?username=amol-rangrao-patil&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" alt="Profile views">
   <img src="https://img.shields.io/github/followers/amol-rangrao-patil?label=Followers&style=flat-square&color=0891B2" alt="GitHub followers">
-  <img src="https://img.shields.io/badge/Google%20Student%20Ambassador-2026-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Student Ambassador 2026">
 </p>
 
 </div>
@@ -38,8 +37,6 @@ I enjoy learning by building projects, exploring new tools and collaborating wit
 - 📊 **Primary interest:** Data Analytics, data visualization and insight generation.
 - 🐍 **Programming:** Python, SQL and problem-solving.
 - 🤖 **Exploring:** AI applications, automation and cloud technologies.
-- 🚀 **Entrepreneurship:** Founder of [Orion Platforms](https://orion-platforms.vercel.app/).
-- 🌐 **Community:** Google Student Ambassador 2026 · GID 909.
 - 🤝 **Open to:** Collaborations, learning opportunities and meaningful projects.
 
 ## 🎯 What I'm Working Towards
@@ -181,8 +178,6 @@ A selection of projects and experiments from my development journey.
 
 ## 🏅 Community & Milestones
 
-- Google Student Ambassador 2026.
-- Founder of Orion Platforms Pvt. Ltd.
 - Active in student technology and developer community initiatives.
 - Interested in data, AI, software development and responsible innovation.
 
